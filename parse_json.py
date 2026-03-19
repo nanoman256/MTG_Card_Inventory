@@ -3,7 +3,6 @@ from collections import defaultdict
 
 from binder import Binder
 from card import Card
-
 def parse_json():
     with open('oracle_cards.json', mode='r', encoding='utf-8') as json_file:
         data = json.load(json_file)
